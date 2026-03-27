@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tisha Vaghani | Interactive Elite Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { background-color: #050505; font-family: 'Plus Jakarta Sans', sans-serif; cursor: crosshair; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 24px; }
+        .text-gradient { background: linear-gradient(to right, #fff, #888); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        #particles-js { position: fixed; width: 100%; height: 100%; z-index: -1; }
+        .heading-font { font-family: 'Syncopate', sans-serif; }
+    </style>
+</head>
+<body class="text-gray-300">
+
+    <div id="particles-js"></div>
+
+    <nav class="fixed w-full z-50 p-8 flex justify-between items-center bg-black/50 backdrop-blur-md">
+        <div class="heading-font text-white font-bold tracking-tighter text-xl">TISHA VAGHANI</div>
+        <div class="hidden md:flex gap-10 text-[10px] tracking-[0.2em] uppercase font-semibold">
+            <a href="#expertise" class="hover:text-white transition">Expertise</a>
+            <a href="#archive" class="hover:text-white transition">Archive</a>
+            <a href="#contact" class="hover:text-white transition">Contact</a>
+        </div>
+    </nav>
+
+    <main class="relative z-10 container mx-auto px-6">
+        
+        <section class="h-screen flex flex-col justify-center">
+            <div class="max-w-4xl">
+                <span class="text-xs tracking-[0.5em] text-gray-500 uppercase mb-4 block">Based in India / Available Globally</span>
+                <h1 class="heading-font text-6xl md:text-9xl text-white leading-none mb-8 opacity-90">
+                    DIGITAL <br> <span class="text-gradient">ALCHEMIST.</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-400 max-w-xl font-light leading-relaxed">
+                     Tisha Vaghani — I blend high-end aesthetics with robust engineering to create digital products that leave a lasting impression.
+                </p>
+            </div>
+        </section>
+
+        <section id="expertise" class="pb-32 grid md:grid-cols-3 gap-6">
+            <div class="glass p-10 hover:bg-white/5 transition duration-500">
+                <span class="text-white font-bold text-3xl mb-4 block underline">01</span>
+                <h3 class="heading-font text-sm tracking-widest text-white mb-4">ENGINEERING</h3>
+                <p class="text-sm text-gray-500 leading-loose">Specializing in React, Node, and Cloud ecosystems. Clean code is my baseline, performance is my obsession.</p>
+            </div>
+
+            <div class="glass p-10 hover:bg-white/5 transition duration-500 mt-12">
+                <span class="text-white font-bold text-3xl mb-4 block underline">02</span>
+                <h3 class="heading-font text-sm tracking-widest text-white mb-4">EXPERIENCE</h3>
+                <p class="text-sm text-gray-500 leading-loose">Building interfaces that don't just look "luxury" but feel intuitive and premium to the touch.</p>
+            </div>
+
+            <div class="glass p-10 hover:bg-white/5 transition duration-500 mt-24">
+                <span class="text-white font-bold text-3xl mb-4 block underline">03</span>
+                <h3 class="heading-font text-sm tracking-widest text-white mb-4">STRATEGY</h3>
+                <p class="text-sm text-gray-500 leading-loose">Working with MNCs to scale digital infrastructure using modern CI/CD and DevOps practices.</p>
+            </div>
+        </section>
+
+        <section id="archive" class="py-32">
+            <h2 class="heading-font text-4xl text-white mb-16 text-center">PROJECT ARCHIVE</h2>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="glass overflow-hidden group">
+                    <div class="h-64 bg-gray-900 flex items-center justify-center overflow-hidden">
+                        <div class="text-gray-700 heading-font text-4xl group-hover:scale-110 transition duration-700">PREMIUM CRM</div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="text-white heading-font text-sm mb-2">Enterprise Resource Portal</h4>
+                        <p class="text-gray-500 text-sm mb-6">A full-stack solution for luxury real estate management.</p>
+                        <div class="flex gap-4 text-[10px] font-bold tracking-widest uppercase">
+                            <span class="text-gray-400">React</span>
+                            <span class="text-gray-400">Firebase</span>
+                            <span class="text-gray-400">Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass overflow-hidden group">
+                    <div class="h-64 bg-gray-900 flex items-center justify-center overflow-hidden">
+                        <div class="text-gray-700 heading-font text-4xl group-hover:scale-110 transition duration-700">AI ENGINE</div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="text-white heading-font text-sm mb-2">Predictive Analytics Tool</h4>
+                        <p class="text-gray-500 text-sm mb-6">Automating data visualization for Fortune 500 tech firms.</p>
+                        <div class="flex gap-4 text-[10px] font-bold tracking-widest uppercase">
+                            <span class="text-gray-400">Node.js</span>
+                            <span class="text-gray-400">Python</span>
+                            <span class="text-gray-400">AWS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-left">
+                <h2 class="heading-font text-2xl text-white">READY TO BUILD?</h2>
+                <p class="text-gray-500 mt-2">Currently accepting select enterprise projects.</p>
+            </div>
+            <a href="mailto:thishavaghani123@gmail.com?subject=Inquiry from Portfolio" class="bg-white text-black px-12 py-5 rounded-full heading-font text-[10px] font-bold hover:scale-105 transition-transform duration-300 tracking-widest">
+                HIRE TISHA
+            </a>
+        </section>
+
+        <section id="contact" class="py-32 flex flex-col md:flex-row gap-16">
+            <div class="md:w-1/2">
+                <h2 class="heading-font text-5xl text-white mb-8">LET'S <br> CONNECT.</h2>
+                <p class="text-gray-400 mb-8 max-w-sm leading-relaxed font-light">
+                    Available for IT roles, freelance consulting, or innovative digital collaborations.
+                </p>
+                <div class="space-y-6 text-[11px] font-semibold tracking-[0.3em] uppercase">
+                    <div class="group cursor-pointer">
+                        <p class="text-gray-600 group-hover:text-white transition">Email</p>
+                        <p class="text-white text-sm lowercase tracking-normal">thishavaghani123@gmail.com</p>
+                    </div>
+                    <div class="group cursor-pointer">
+                        <p class="text-gray-600 group-hover:text-white transition">Location</p>
+                        <p class="text-white text-sm tracking-normal">Surat, Gujarat, IN</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:w-1/2 glass p-10 shadow-2xl flex flex-col justify-center items-center text-center space-y-10">
+                <div class="space-y-4">
+                    <h3 class="heading-font text-xl text-white">DIRECT INQUIRY</h3>
+                    <p class="text-gray-500 text-sm font-light max-w-xs leading-relaxed">
+                        I prefer a direct conversation. Click below to send me an email directly from your mailbox.
+                    </p>
+                </div>
+                
+                <div class="w-full space-y-4">
+                    <a href="mailto:thishavaghani123@gmail.com?subject=Project Inquiry&body=Hello Tisha, I'd like to talk about..." 
+                       class="w-full bg-white text-black py-6 heading-font text-[10px] font-bold tracking-[0.2em] hover:bg-gray-200 transition-all rounded-xl shadow-lg active:scale-95 block text-center uppercase">
+                        Launch Mail App
+                    </a>
+                    
+                    <p class="text-[9px] text-gray-600 tracking-widest uppercase">Or connect via socials</p>
+                    
+                    <div class="flex gap-4 justify-center">
+                        <a href="https://linkedin.com" class="glass px-6 py-3 text-[10px] hover:text-white transition">LinkedIn</a>
+                        <a href="https://github.com" class="glass px-6 py-3 text-[10px] hover:text-white transition">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="py-12 border-t border-white/5 text-center">
+            <p class="text-[9px] tracking-[0.4em] text-gray-700 uppercase">TISHA VAGHANI &copy; 2026 / ALL RIGHTS RESERVED</p>
+        </footer>
+    </main>
+
+    <script>
+        particlesJS("particles-js", {
+            "particles": {
+                "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+                "color": { "value": "#ffffff" },
+                "shape": { "type": "circle" },
+                "opacity": { "value": 0.2, "random": false },
+                "size": { "value": 2, "random": true },
+                "line_linked": { "enable": true, "distance": 150, "color": "#ffffff", "opacity": 0.1, "width": 1 },
+                "move": { "enable": true, "speed": 1, "direction": "none", "random": false, "straight": false, "out_mode": "out", "bounce": false }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": { "onhover": { "enable": true, "mode": "grab" }, "onclick": { "enable": true, "mode": "push" }, "resize": true },
+                "modes": { "grab": { "distance": 140, "line_linked": { "opacity": 0.5 } } }
+            },
+            "retina_detect": true
+        });
+    </script>
+</body>
+</html>
